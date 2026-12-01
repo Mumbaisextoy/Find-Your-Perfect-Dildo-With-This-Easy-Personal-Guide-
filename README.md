@@ -1,6 +1,6 @@
 # Find Your Perfect Dildo With This Easy Personal Guide
 
-The right[**dildo**](https://www.mumbaisextoy.com/6-glass-dildo) can teach you things about your body that you never knew. The trick is finding one that feels like it was picked just for you.
+The right [**dildo**](https://www.mumbaisextoy.com/6-glass-dildo) can teach you things about your body that you never knew. The trick is finding one that feels like it was picked just for you.
 
 That's easier said than done when you're staring at rows of shapes, sizes and styles. It's completely normal to feel a little lost. Once you know what you enjoy, though, the choice gets much simpler. Let's work it out together, one step at a time.
 
